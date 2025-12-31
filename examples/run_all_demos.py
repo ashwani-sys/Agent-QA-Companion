@@ -1,3 +1,8 @@
+import sys
+import os
+ 
+# Add parent directory to path so imports work when running from examples folder
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from examples.demo import main
 from examples.batch_demo import batch_process_example
 

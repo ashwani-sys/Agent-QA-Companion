@@ -1,0 +1,57 @@
+{
+  "bug_id": "7145ec46-1880-421f-8b79-9b6ae9f09991",
+  "schema_version": "1.0.0",
+  "source_metadata": {
+    "source_type": "error_log",
+    "source_id": "C:\\Users\\ashwani.nigam\\project\\Agent-QA-Companion\\test_data\\Bug_Details.txt",
+    "ingestion_timestamp": "2025-12-31T04:54:18.408956",
+    "file_name": "Bug_Details.txt",
+    "file_size_bytes": 6007,
+    "ado_work_item_id": null,
+    "raw_text_length": 5858
+  },
+  "error_type": {
+    "value": "unavailable",
+    "confidence": 0.715,
+    "source": "regex_strict",
+    "raw_evidence": "vice Now-Incident-Response Time]: JAWS is reading unavailable after expanding the \"Show timing breakdown\" butto",
+    "extraction_timestamp": "2025-12-31T04:54:18.424279"
+  },
+  "component_module": {
+    "value": null,
+    "confidence": 0.0,
+    "source": "regex_loose",
+    "raw_evidence": null,
+    "extraction_timestamp": "2025-12-31T04:54:18.424314"
+  },
+  "trigger_repro_steps": {
+    "value": "Step 1: Open JAWS and Navigate to above URL \nStep 2: Navigate to \"All applications\" tab list through keyboard TAB and press Enter.\nStep 3: Navigate to \"Incident\" tab through keyboard TAB and Press Enter.\nStep 4: Navigate to \"Create New\" button through keyboard TAB and press Enter.\nStep 5: Navigate to \"Response Time\" through keyboard TAB and press Enter to expand.\nStep 6: Navigate to \"Show timing breakdown\" button through keyboard TAB and press Enter.\nStep 7: Now verify JAWS behavior on this button after expanding.",
+    "confidence": 1.0,
+    "source": "regex_strict",
+    "raw_evidence": ".do\nScreen Readers: JAWS(18.0.4104)\n\nRepro Steps:\nStep 1: Open JAWS and Navigate to above URL \nStep 2: Navigate to \"All applications\" tab list through keyboard TAB and press Enter.\nStep 3: Navigate to \"Incident\" tab through keyboard TAB and Press Enter.\nStep 4: Navigate to \"Create New\" button through keyboard TAB and press Enter.\nStep 5: Navigate to \"Response Time\" through keyboard TAB and press Enter to expand.\nStep 6: Navigate to \"Show timing breakdown\" button through keyboard TAB and press...",
+    "extraction_timestamp": "2025-12-31T04:54:18.424329"
+  },
+  "observed_behavior": {
+    "value": "JAWS is reading unavailable after expanding the \"Show timing breakdown\" button.\nJAWS is reading it as \"unavailable expanded Show timing breakdown button unavailable expanded\".\nRefer attachments<MAS 4.2.1_ServiceNow_Response Time.png><MAS 4.2.1_ServiceNow_Response Time.wmv>",
+    "confidence": 1.0,
+    "source": "regex_strict",
+    "raw_evidence": "r on this button after expanding.\n\nActual Result:\nJAWS is reading unavailable after expanding the \"Show timing breakdown\" button.\nJAWS is reading it as \"unavailable expanded Show timing breakdown button unavailable expanded\".\nRefer attachments<MAS 4.2.1_ServiceNow_Response Time.png><MAS 4.2.1_ServiceNow_Response Time.wmv>\n\nExpected Result:\nJAWS should not read the unavai",
+    "extraction_timestamp": "2025-12-31T04:54:18.424338"
+  },
+  "expected_behavior": {
+    "value": "JAWS should not read the unavailable after expanding the \"Show timing breakdown\" button.\nJAWS should read it as \"Show timing breakdown button expanded\".\nOther instances where the same issue repros:\nIssue repros throughout the application.\n========================================================================================\n[RS3-16295]- Outlook fails to Launch through the Action Center\nPre-requisite:\nMSIT Windows 10 RS2-15063 is installed on a Lenovo T460s",
+    "confidence": 1.0,
+    "source": "regex_strict",
+    "raw_evidence": "1_ServiceNow_Response Time.wmv>\n\nExpected Result:\nJAWS should not read the unavailable after expanding the \"Show timing breakdown\" button.\nJAWS should read it as \"Show timing breakdown button expanded\".\nOther instances where the same issue repros:\nIssue repros throughout the application.\n========================================================================================\n[RS3-16295]- Outlook fails to Launch through the Action Center\nPre-requisite:\nMSIT Windows 10 RS2-15063 is installed on...",
+    "extraction_timestamp": "2025-12-31T04:54:18.424348"
+  },
+  "severity": null,
+  "environment": null,
+  "failure_classification": null,
+  "overall_confidence": 0.743,
+  "fields_extracted_by_regex": 4,
+  "fields_enriched_by_nlp": 0,
+  "total_extractable_fields": 5,
+  "processing_timestamp": "2025-12-31T04:54:18.424475",
+  "nlp_enrichment_applied": false
+}
